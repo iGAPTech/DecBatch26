@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Internal CSS -->
+    <style>
+        table{
+            width:50%;
+            margin: auto;
+            margin-top: 50px;
+        }
+        table,th,td{
+            border:1px solid red;
+            border-collapse: collapse;
+            padding: 5px;
+        }
+        th{
+            color: white;
+            background-color: grey;
+        }
+    </style>
+</head>
+<body>
+    
+    
+    <table>
+        <tr>
+            <th colspan="5">User Details</th>
+        </tr>
+        <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Mobile No.</th>
+            <th>city</th>
+            <th>Score</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Kishor</td>
+            <td>9863684234</td>
+            <td>Kolhapur</td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td rowspan="2">2</td>
+            <td rowspan="2">Vivek</td>
+            <td>7823864423</td>
+            <td rowspan="2">Pune</td>
+            <td rowspan="2">7</td>
+        </tr>
+        <tr>
+            <!-- <td></td> -->
+            <!-- <td></td> -->
+            <td>9635233456</td>
+            <!-- <td></td> -->
+            <!-- <td></td> -->
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Kedar</td>
+            <td>8827323234</td>
+            <td>Mumbai</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <th colspan="4">Total Score</th>
+            <th>24</th>
+        </tr>
+    </table>
+</body>
+</html>

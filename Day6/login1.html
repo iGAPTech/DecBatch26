@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .loginPage{
+            background-color: rgb(127, 133, 139);
+            width:30%;
+            padding: 40px;
+            margin:auto;
+            margin-top: 50px;
+            border-radius: 15px;
+            color: white;
+        }
+        .text-center{
+            text-align: center;
+            color: white;
+        }
+        .loginForm{
+            padding: 20px;
+        }
+        .mb{
+            margin-bottom: 18px;
+        }
+
+        input{
+            width:90%;
+            padding: 12px;
+            font-size: 16px;
+            margin-top: 8px;
+        }
+        input:focus{
+            outline: 2px solid green;
+        }
+        
+
+        .login-btn{
+            display: block;
+            margin: auto;
+            width:90px;
+            padding: 12px;
+            background-color: wheat;
+            border-radius: 8px;
+        }
+
+        .login-btn:hover{
+            background-color: aquamarine;
+        }
+
+        select{
+            width: 97%;
+            padding: 12px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="loginPage">
+        <h1 class="text-center">Login</h1>
+        <hr>
+
+        <form action="" method="POST" class="loginForm">
+
+            <div class="mb">
+                <label for="">Select UserType</label> <br>
+                <select name="usertype" id="">
+                    <option value="admin">Admin</option>
+                    <option value="student">Student</option>
+                </select>
+            </div>
+
+            <div class="mb">
+                <label for="">Email</label><br>
+                <input type="email" name="email" placeholder="Enter Email" required>
+            </div>
+
+            <div class="mb">
+                <label for="">Password</label><br>
+                <input type="password" name="password" placeholder="Enter Password" required>
+            </div>
+
+            <div class="mb">
+                <button type="submit" class="login-btn">Login</button>
+            </div>
+            <div class="text-center">
+                <a href="register.html">New User ? Click here to Register.!</a>
+            </div>
+
+
+        </form>
+    </div>
+</body>
+</html>

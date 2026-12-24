@@ -1,0 +1,48 @@
+.loginPage{
+            background-color: rgb(127, 133, 139);
+            width:30%;
+            padding: 40px;
+            margin:auto;
+            margin-top: 50px;
+            border-radius: 15px;
+            color: white;
+        }
+        .text-center{
+            text-align: center;
+            color: white;
+        }
+        .loginForm{
+            padding: 20px;
+        }
+        .mb{
+            margin-bottom: 18px;
+        }
+
+        input{
+            width:90%;
+            padding: 12px;
+            font-size: 16px;
+            margin-top: 8px;
+        }
+        input:focus{
+            outline: 2px solid green;
+        }
+        
+
+        .login-btn{
+            display: block;
+            margin: auto;
+            width:90px;
+            padding: 12px;
+            background-color: wheat;
+            border-radius: 8px;
+        }
+
+        .login-btn:hover{
+            background-color: aquamarine;
+        }
+
+        select{
+            width: 97%;
+            padding: 12px;
+        }
